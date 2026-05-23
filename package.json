@@ -8,5 +8,8 @@
   "keywords": [],
   "author": "Oscar",
   "license": "ISC",
-  "description": "Este es mi primer proyecto :)"
+  "description": "Este es mi primer proyecto :)",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
