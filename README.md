@@ -1,2 +1,4 @@
-# Ecommerce Orion
-Proyecto Node.js con arquitectura MVC
+## Tecnologias
+- Node.js
+- Express
+- MVC
