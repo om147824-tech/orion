@@ -2,8 +2,8 @@ const express = require('express');
 
 const router = express.Router();
 
-router.get('/', (req, res) => {
-    res.send('Inicio');
-});
+const homeController = require('../controllers/homeController');
+
+router.get('/', homeController.home);
 
 module.exports = router;
